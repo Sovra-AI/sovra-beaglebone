@@ -1,0 +1,13 @@
+{
+  "name": "sovra-beaglebone",
+  "owner": {
+    "name": "Sovra-AI"
+  },
+  "plugins": [
+    {
+      "name": "sovra-beaglebone",
+      "source": "./",
+      "description": "Set up a BeagleBone Black or other BeagleBoard, build projects for it, deploy them with one click and look after it."
+    }
+  ]
+}
