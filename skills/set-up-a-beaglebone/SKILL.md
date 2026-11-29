@@ -29,9 +29,8 @@ possible. Ask one question at a time and explain each step in plain words.
    - Prove it: `ssh -o BatchMode=yes debian@<address> 'cat /proc/device-tree/model; uname -m'`.
 4. **Advise on the default password.** If it still is the published default, suggest
    `passwd` on the board and explain why: anyone on the network could sign in.
-5. **Finish** by telling them the address that worked and that they can now press
-   **Code for my BeagleBone** on the plugin card (or open **Code** and pick their board)
-   to build something and **Deploy** it.
+5. **Finish** by telling them the address that worked and that they can now ask for
+   something to run on it, for example "make the user lights blink".
 
 Look up anything board-specific (pinouts, cape support, image versions) on the web from
 docs.beagleboard.org instead of guessing, and say which page you used.

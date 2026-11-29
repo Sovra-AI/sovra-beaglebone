@@ -16,8 +16,8 @@ BeagleY-AI).
 ## Use it
 
 1. In Sovra open **Plugins → Made by Sovra** and choose **Install** on *BeagleBone*.
-2. Press **Code for my BeagleBone**. Sovra opens **Code** with a project for the board.
-3. Say what you want ("blink the user lights"), check the changes, press **Deploy**.
+2. Press **Build for my BeagleBone** and say what you want, for example
+   "blink the user lights". Sovra writes it, copies it to the board and starts it.
 
 Every command that changes your computer or the board shows a card first, and nothing
 runs until you allow it.
